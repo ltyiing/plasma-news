@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>等离子体 · 可控核聚变 前沿日报</title>
+<meta name="description" content="每日自动聚合等离子体物理与可控核聚变领域的最新新闻资讯、重要论文摘要与 BibTeX 引用信息。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='%2322d3ee'/%3E%3Cellipse cx='16' cy='16' rx='14' ry='5' fill='none' stroke='%23f472b6' stroke-width='1.6' transform='rotate(-25 16 16)'/%3E%3Cellipse cx='16' cy='16' rx='14' ry='5' fill='none' stroke='%23a78bfa' stroke-width='1.2' transform='rotate(35 16 16)'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#22d3ee"/><stop offset="0.55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+            </linearGradient>
+          </defs>
+          <circle cx="20" cy="20" r="6.4" fill="url(#g1)"/>
+          <ellipse cx="20" cy="20" rx="17" ry="6.2" fill="none" stroke="url(#g1)" stroke-width="1.7" opacity="0.85" transform="rotate(-28 20 20)"/>
+          <ellipse cx="20" cy="20" rx="17" ry="6.2" fill="none" stroke="url(#g1)" stroke-width="1.5" opacity="0.55" transform="rotate(38 20 20)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>等离子体 · 可控核聚变</strong>
+        <em>前沿日报 / Plasma &amp; Fusion Daily</em>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <span class="status-pill" id="statusPill"><i class="dot"></i><span id="statusText">初始化…</span></span>
+      <button class="btn btn-ghost" id="refreshBtn" type="button">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/>
+        </svg>
+        <span>立即更新</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>每日追踪<span class="grad">等离子体</span>与<span class="grad">可控核聚变</span>的前沿进展</h1>
+      <p class="lede">
+        自动汇总 arXiv 预印本与权威机构资讯，覆盖磁约束、惯性约束、等离子体物理、材料部件、诊断与智能算法、产业与政策。
+        每条资讯标注来源，每篇论文附完整 BibTeX 引用。
+      </p>
+      <div class="hero-meta">
+        <span><b id="genTime">—</b> 数据快照</span>
+        <span class="sep"></span>
+        <span><b id="nextRefresh">—</b> 下次自动检测</span>
+        <span class="sep"></span>
+        <span>刷新周期 <b>6 小时</b></span>
+      </div>
+    </div>
+    <div class="orbit-deco" aria-hidden="true">
+      <svg viewBox="0 0 240 240" width="100%" height="100%">
+        <defs>
+          <radialGradient id="core" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#e0f7ff"/><stop offset="45%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/>
+          </linearGradient>
+        </defs>
+        <circle cx="120" cy="120" r="46" fill="url(#core)" opacity="0.55"/>
+        <ellipse class="ring r1" cx="120" cy="120" rx="96" ry="34" fill="none" stroke="url(#ring)" stroke-width="1.4" opacity="0.75"/>
+        <ellipse class="ring r2" cx="120" cy="120" rx="96" ry="34" fill="none" stroke="#a78bfa" stroke-width="1.2" opacity="0.45"/>
+        <ellipse class="ring r3" cx="120" cy="120" rx="70" ry="22" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.35"/>
+        <circle cx="120" cy="120" r="16" fill="#0b1220" stroke="url(#ring)" stroke-width="1.6"/>
+        <circle cx="120" cy="120" r="7" fill="#22d3ee" opacity="0.9">
+          <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+      </svg>
+    </div>
+  </section>
+
+  <section class="stats" id="statsGrid" aria-label="统计概览"></section>
+
+  <section class="panel heatmap-panel">
+    <div class="panel-head">
+      <h2>热力图</h2>
+      <p class="panel-sub">左：近 13 周每日收录强度（资讯 + 论文）；右：主题 × 来源分布热度</p>
+    </div>
+    <div class="heatmap-grid">
+      <div class="hm-block">
+        <div class="hm-title">每日收录强度 <span class="hm-note" id="calRange"></span></div>
+        <div class="cal-heatmap" id="calHeatmap"></div>
+        <div class="hm-legend">
+          <span>少</span>
+          <i class="lv0"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i><i class="lv4"></i>
+          <span>多</span>
+        </div>
+      </div>
+      <div class="hm-block">
+        <div class="hm-title">主题 × 来源</div>
+        <div class="matrix-heatmap" id="matrixHeatmap"></div>
+      </div>
+    </div>
+    <div class="hm-tooltip" id="hmTooltip" hidden></div>
+  </section>
+
+  <section class="panel feed-panel">
+    <div class="panel-head feed-head">
+      <div>
+        <h2>资讯与论文</h2>
+        <p class="panel-sub" id="feedSub">—</p>
+      </div>
+      <div class="seg" id="tabs" role="tablist">
+        <button class="seg-btn active" data-tab="all" role="tab">全部</button>
+        <button class="seg-btn" data-tab="news" role="tab">新闻资讯</button>
+        <button class="seg-btn" data-tab="paper" role="tab">论文摘要</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="搜索标题、摘要、作者…" autocomplete="off" />
+      </div>
+      <div class="chips" id="topicChips"></div>
+      <div class="sortbox">
+        <select id="regionSelect">
+          <option value="all">全部来源</option>
+          <option value="cn">国内中文</option>
+          <option value="intl">国际</option>
+        </select>
+      </div>
+      <div class="sortbox">
+        <select id="sortSelect">
+          <option value="new">按时间（最新）</option>
+          <option value="old">按时间（最早）</option>
+          <option value="az">按标题 A→Z</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="feed" class="feed"></div>
+    <div class="load-more-wrap">
+      <button class="btn btn-load" id="loadMoreBtn" type="button" hidden>加载更多</button>
+      <p class="empty" id="emptyState" hidden>没有匹配的条目，试试调整筛选条件。</p>
+    </div>
+  </section>
+
+  <section class="panel sources-panel">
+    <div class="panel-head">
+      <h2>数据来源与说明</h2>
+    </div>
+    <div class="sources-grid" id="sourcesGrid"></div>
+    <ul class="notes">
+      <li>本站在服务器端实时抓取 arXiv、Crossref 中文期刊与多家机构 RSS / 新闻页面，每 6 小时检测一次更新；若上游不可达则回退到最近一次成功快照。</li>
+      <li>国内来源包括中科院等离子体物理研究所（EAST 依托单位）、科技日报、科学网，以及 Crossref 收录的中文期刊论文（如《中国激光》《中国科学》等）。</li>
+      <li>新闻保留近 200 天、论文保留近 150 天的条目；仅收录与等离子体 / 聚变主题相关的结果，机构动态中的行政、后勤类消息会被过滤。</li>
+      <li>BibTeX 由 arXiv 元数据自动生成，含作者、年份、arXiv 编号、分类、DOI（如有）与摘要，可直接导入 LaTeX / Zotero。</li>
+      <li>版权归原作者与来源机构所有，本站仅做聚合与摘要展示，点击卡片可跳转原文。</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span>Plasma &amp; Fusion Daily · 自动聚合 · 每日更新</span>
+    <span id="footStamp">—</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="./app.js"></script>
+</body>
+</html>
