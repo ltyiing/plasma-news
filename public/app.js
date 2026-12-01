@@ -453,8 +453,9 @@ function renderFeed() {
   slice.forEach((item, idx) => host.appendChild(buildCard(item, tmap, idx)));
 
   const btn = $('#loadMoreBtn');
-  btn.hidden = items.length <= state.shown;
-  btn.textContent = `加载更多（还有 ${items.length - state.shown} 条）`;
+  const remain = Math.max(0, items.length - state.shown);
+  btn.hidden = remain === 0;
+  btn.textContent = `加载更多（还有 ${remain} 条）`;
 }
 
 function buildCard(item, tmap, idx) {
