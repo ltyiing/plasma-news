@@ -128,6 +128,13 @@
       </div>
       <div class="chips" id="topicChips"></div>
       <div class="sortbox">
+        <select id="regionSelect">
+          <option value="all">全部来源</option>
+          <option value="cn">国内中文</option>
+          <option value="intl">国际</option>
+        </select>
+      </div>
+      <div class="sortbox">
         <select id="sortSelect">
           <option value="new">按时间（最新）</option>
           <option value="old">按时间（最早）</option>
@@ -149,8 +156,9 @@
     </div>
     <div class="sources-grid" id="sourcesGrid"></div>
     <ul class="notes">
-      <li>本站在服务器端实时抓取 arXiv API 与多家机构 RSS 源，每 6 小时检测一次更新；若上游不可达则回退到最近一次成功快照。</li>
-      <li>新闻保留近 200 天、论文保留近 150 天的条目；论文按提交时间倒序，仅收录与等离子体 / 聚变主题相关的结果。</li>
+      <li>本站在服务器端实时抓取 arXiv、Crossref 中文期刊与多家机构 RSS / 新闻页面，每 6 小时检测一次更新；若上游不可达则回退到最近一次成功快照。</li>
+      <li>国内来源包括中科院等离子体物理研究所（EAST 依托单位）、科技日报、科学网，以及 Crossref 收录的中文期刊论文（如《中国激光》《中国科学》等）。</li>
+      <li>新闻保留近 200 天、论文保留近 150 天的条目；仅收录与等离子体 / 聚变主题相关的结果，机构动态中的行政、后勤类消息会被过滤。</li>
       <li>BibTeX 由 arXiv 元数据自动生成，含作者、年份、arXiv 编号、分类、DOI（如有）与摘要，可直接导入 LaTeX / Zotero。</li>
       <li>版权归原作者与来源机构所有，本站仅做聚合与摘要展示，点击卡片可跳转原文。</li>
     </ul>

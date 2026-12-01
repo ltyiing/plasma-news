@@ -5,6 +5,7 @@ const state = {
   meta: null,
   tab: 'all',
   topic: 'all',
+  region: 'all',
   query: '',
   sort: 'new',
   pageSize: 10,
@@ -38,6 +39,10 @@ const SOURCE_COLORS = {
   sd: '#34d399',
   wnn: '#fbbf24',
   nature: '#f472b6',
+  ipp: '#fb7185',
+  stdaily: '#fcd34d',
+  sciencenet: '#4ade80',
+  cnjournal: '#f59e0b',
 };
 
 function topicMap() {
@@ -188,7 +193,7 @@ function renderStats() {
     { label: '近 7 日资讯', value: s.weekNews || 0, sub: '滚动更新', accent: '#f472b6' },
     { label: '近 7 日论文', value: s.weekPapers || 0, sub: '滚动更新', accent: '#34d399' },
     { label: '数据来源', value: bySourceCount, sub: '机构 + 预印本', accent: '#fbbf24' },
-    { label: '覆盖主题', value: Object.values(s.byTopic || {}).filter((t) => t.total > 0).length, sub: '六大方向', accent: '#fb7185' },
+    { label: '国内条目', value: s.cnTotal || 0, sub: `中文新闻 ${s.cnNews || 0} · 中文论文 ${s.cnPapers || 0}`, accent: '#fb7185' },
   ];
   cards.forEach((c) => {
     const card = el('div', 'stat-card');
@@ -288,6 +293,10 @@ function renderMatrix() {
   if (!sourceOrder.includes('arxiv')) {
     sourceOrder.push('arxiv');
     sourceLabel.arxiv = 'arXiv';
+  }
+  if (!sourceOrder.includes('cnjournal')) {
+    sourceOrder.push('cnjournal');
+    sourceLabel.cnjournal = '中文期刊';
   }
 
   const matrix = {};
@@ -403,6 +412,8 @@ function feedItems() {
   if (state.tab === 'news') items = items.filter((i) => i.kind === 'news');
   if (state.tab === 'paper') items = items.filter((i) => i.kind === 'paper');
   if (state.topic !== 'all') items = items.filter((i) => (i.topics || []).includes(state.topic));
+  if (state.region === 'cn') items = items.filter((i) => i.lang === 'zh');
+  if (state.region === 'intl') items = items.filter((i) => i.lang !== 'zh');
   const q = state.query.trim().toLowerCase();
   if (q) {
     items = items.filter((i) => {
@@ -463,6 +474,7 @@ function buildCard(item, tmap, idx) {
     top.appendChild(tag);
   });
   top.appendChild(el('span', 'tag src', item.source));
+  if (item.lang === 'zh') top.appendChild(el('span', 'tag lang', '中文'));
   top.appendChild(el('span', 'card-date', fmtDateOnly(item.date)));
   card.appendChild(top);
 
@@ -495,8 +507,12 @@ function buildCard(item, tmap, idx) {
     actions.appendChild(abs);
 
     const pdf = el('a', 'link-btn', 'PDF');
-    pdf.href = item.pdfUrl; pdf.target = '_blank'; pdf.rel = 'noopener noreferrer';
-    actions.appendChild(pdf);
+    if (item.pdfUrl) {
+      pdf.href = item.pdfUrl;
+      pdf.target = '_blank';
+      pdf.rel = 'noopener noreferrer';
+      actions.appendChild(pdf);
+    }
 
     if (item.doi) {
       const doi = el('a', 'link-btn subtle', 'DOI');
@@ -581,6 +597,7 @@ function renderSources() {
   const bySource = (data.stats && data.stats.bySource) || {};
   const list = (data.sources || []).map((s) => ({ ...s, count: bySource[s.id] || 0 }));
   list.push({ id: 'arxiv', name: 'arXiv 预印本（plasm-ph 等）', short: 'arXiv', url: 'https://arxiv.org/list/physics.plasm-ph/recent', count: bySource.arxiv || 0 });
+  list.push({ id: 'cnjournal', name: 'Crossref 中文期刊（中国激光 / 中国科学 等）', short: '中文期刊', url: 'https://search.crossref.org/?q=%E6%A0%B8%E8%81%9A%E5%8F%98', count: bySource.cnjournal || 0 });
   list.forEach((s) => {
     const card = el('a', 'source-card');
     card.href = s.url;
@@ -631,6 +648,12 @@ function bindEvents() {
 
   $('#sortSelect').addEventListener('change', (e) => {
     state.sort = e.target.value;
+    state.shown = state.pageSize;
+    renderFeed();
+  });
+
+  $('#regionSelect').addEventListener('change', (e) => {
+    state.region = e.target.value;
     state.shown = state.pageSize;
     renderFeed();
   });

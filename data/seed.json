@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T07:44:57.959Z",
+  "generatedAt": "2026-12-01T07:58:43.849Z",
   "timezone": "Asia/Shanghai",
   "topics": [
     {
@@ -105,16 +105,16 @@
     }
   ],
   "stats": {
-    "newsCount": 32,
-    "paperCount": 267,
-    "total": 299,
+    "newsCount": 41,
+    "paperCount": 246,
+    "total": 287,
     "todayNews": 0,
     "todayPapers": 0,
-    "weekNews": 4,
+    "weekNews": 5,
     "weekPapers": 44,
-    "cnNews": 0,
-    "cnPapers": 27,
-    "cnTotal": 27,
+    "cnNews": 9,
+    "cnPapers": 6,
+    "cnTotal": 15,
     "earliest": "2024-01-01",
     "latest": "2026-11-30",
     "byTopic": {
@@ -125,8 +125,8 @@
       },
       "inertial": {
         "news": 1,
-        "papers": 13,
-        "total": 14
+        "papers": 14,
+        "total": 15
       },
       "material": {
         "news": 1,
@@ -135,36 +135,53 @@
       },
       "diagnostic": {
         "news": 2,
-        "papers": 42,
-        "total": 44
+        "papers": 39,
+        "total": 41
       },
       "industry": {
-        "news": 8,
-        "papers": 7,
+        "news": 9,
+        "papers": 6,
         "total": 15
       },
       "plasma": {
-        "news": 15,
-        "papers": 210,
-        "total": 225
+        "news": 22,
+        "papers": 188,
+        "total": 210
       },
       "other": {
-        "news": 5,
+        "news": 7,
         "papers": 29,
-        "total": 34
+        "total": 36
       }
     },
     "bySource": {
+      "ipp": 9,
       "phys": 1,
       "fia": 10,
       "wnn": 4,
       "sd": 2,
       "nature": 14,
       "mit": 1,
-      "arxiv": 267
+      "arxiv": 240,
+      "cnjournal": 6
     }
   },
   "news": [
+    {
+      "id": "ipp-5cvl1y",
+      "title": "等离子体所召开2026年度宣传科普工作会议",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202611/t20261130_866923.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "date": "2026-11-30",
+      "topics": [
+        "plasma"
+      ]
+    },
     {
       "id": "phys-1cocpab",
       "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
@@ -456,6 +473,36 @@
       ]
     },
     {
+      "id": "ipp-1wvigaa",
+      "title": "等离子体所科研人员获2026年度蔡诗东等离子体物理奖青年奖",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202610/t20261027_863151.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-10-27T00:00:00Z",
+      "date": "2026-10-27",
+      "topics": [
+        "plasma"
+      ]
+    },
+    {
+      "id": "ipp-n6xe0g",
+      "title": "等离子体所青年人才入选2026年度中国科协青年工程师专项计划",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202610/t20261016_861977.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-10-16T00:00:00Z",
+      "date": "2026-10-16",
+      "topics": [
+        "plasma"
+      ]
+    },
+    {
       "id": "nature-1b7ls59",
       "title": "Beamstop-free small-angle X-ray scattering for multiscale structure measurement of high-energy-density plasma",
       "summary": "点击查看原文了解详情。",
@@ -486,6 +533,36 @@
       ]
     },
     {
+      "id": "ipp-1nuh3i2",
+      "title": "2026年全国科普月“人造太阳”科普点燃公众科学热情",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202610/t20261010_859422.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-10-10T00:00:00Z",
+      "date": "2026-10-10",
+      "topics": [
+        "other"
+      ]
+    },
+    {
+      "id": "ipp-6c3sc6",
+      "title": "等离子体所聚变科普基地入选2026年“典赞・科普中国”科普阵地建设类...",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202610/t20261008_858907.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-10-08T00:00:00Z",
+      "date": "2026-10-08",
+      "topics": [
+        "plasma"
+      ]
+    },
+    {
       "id": "nature-2epx2i",
       "title": "Generative diffusion surrogates with analytical variance schedule",
       "summary": "点击查看原文了解详情。",
@@ -501,6 +578,37 @@
       ]
     },
     {
+      "id": "ipp-19yo3lz",
+      "title": "CRAFT大科学工程系列论坛举办",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202609/t20260923_858196.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-09-23T00:00:00Z",
+      "date": "2026-09-23",
+      "topics": [
+        "other"
+      ]
+    },
+    {
+      "id": "ipp-1hbavr8",
+      "title": "等离子体所应邀参加浦江创新论坛及蔚来资本投资人大会",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202609/t20260918_857574.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-09-18T00:00:00Z",
+      "date": "2026-09-18",
+      "topics": [
+        "industry",
+        "plasma"
+      ]
+    },
+    {
       "id": "nature-le76ku",
       "title": "Unveiling the beam-wake interactions in plasma wakefield acceleration",
       "summary": "点击查看原文了解详情。",
@@ -511,6 +619,36 @@
       "lang": "en",
       "publishedAt": "2026-09-16T00:00:00.000Z",
       "date": "2026-09-16",
+      "topics": [
+        "plasma"
+      ]
+    },
+    {
+      "id": "ipp-ohrsq1",
+      "title": "逐光聚变 筑梦科创｜等离子体所暑期研学活动汇聚全国高校青年英才",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202609/t20260915_857183.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-09-15T00:00:00Z",
+      "date": "2026-09-15",
+      "topics": [
+        "plasma"
+      ]
+    },
+    {
+      "id": "ipp-1whp67w",
+      "title": "等离子体所参加2026年全国科普月安徽省暨合肥市主场活动",
+      "summary": "点击查看原文了解详情。",
+      "url": "http://www.ipp.cas.cn/xwdt/zhxw/202609/t20260914_857053.html",
+      "source": "等离子体所",
+      "sourceName": "中科院等离子体物理研究所",
+      "sourceId": "ipp",
+      "lang": "zh",
+      "publishedAt": "2026-09-14T00:00:00Z",
+      "date": "2026-09-14",
       "topics": [
         "plasma"
       ]
@@ -9669,180 +9807,21 @@
       "bibtex": "@misc{gutierrez2026end,\n  title        = {{End-to-End Differentiable Diffusion Conditioning for Physics-Informed Optimization}},\n  author       = {Ricardo Luna Gutierrez and Vineet Gundecha and Rahman Ejaz and Varchas Gopalaswamy and Riccardo Betti and Sahand Ghorbanpour and Aarne Lees and Soumyendu Sarkar},\n  year         = {2026},\n  howpublished = {arXiv preprint},\n  eprint       = {2610.31721},\n  archivePrefix= {arXiv},\n  primaryClass = {cs.LG},\n  url          = {https://arxiv.org/abs/2610.31721},\n  abstract     = {{Optimizing high-dimensional physical systems under expensive evaluations and complex constraints is a central challenge in science and engineering. In offline model-based optimization (MBO), methods must improve designs using only a fixed dataset and no test-time access to the true objective. However, existing methods typically suffer from conservatism, unconstrained surrogate exploitation, or function as static inference-time samplers that cannot refine candidates against precise physical objectives. In this paper, we propose Differentiable Diffusion Conditioning (D2C) for offline MBO, which leverages the fact that deterministic sampling makes the reverse denoising chain differentiable with respect to the conditioning signal. D2C turns a frozen conditional diffusion model into an end-to-end gradient-based optimizer by directly optimizing conditioning variables at test time via gradients…}},\n  note         = {arXiv:2610.31721 [cs.LG]}\n}"
     },
     {
-      "id": "cn-1bdlt90",
-      "doi": "10.63221/eesp.v2i04.1-7",
-      "title": "低温等离子体技术优化再生骨料混凝土界面结构",
-      "abstract": "我国年产建筑垃圾已逾35亿吨，其中废弃混凝土占60%～70%，而再生骨料混凝土因界面过渡区微观缺陷造成的性能劣化，难以用于承重结构。研究探讨的核心问题是：低温等离子体表面改性能否从根本上强化再生骨料与水泥浆体的界面结合，从而突破其性能瓶颈。研究以表面改性理论与界面增强机理为框架，以某企业提供的拆除C30废弃混凝土再生骨料为对象，骨料经清洗、破碎分级与干燥后，在氧气低温等离子体环境中完成表面活化，按C30等级设计配合比，以50%～100%取代率制备混凝土试件；借助扫描电子显微镜-能谱分析、显微硬度测试与抗压强度试验，建立微观结构与宏观性能的跨尺度关联。结果表明：处理后骨料表面砂浆附着层厚度由2.1mm降至0.6mm，吸水率由6.8%降至4.2%，接触角由78°降至31°；界面过渡区宽度由65μm缩减至42μm，降幅35.4%，界面区显微硬度由68.5HV提升至89.2HV，Ca/Si比由1.8降至1.3；混凝土28d抗压强度由32.8MPa提高至38.5MPa，增幅17.4%，达到C35等级要求，优于传统化学改性方法的8%～15%。研究揭示了物理刻蚀与化学活化协同增强界面的作用机理，构建了“处理参数—表面特性—界面结构—宏观性能”跨尺度分析框架，为建筑垃圾资源化与土木工程可持续发展提供了新途径。",
-      "authors": [
-        "瑞娜 李",
-        "长明 李"
-      ],
-      "authorLine": "瑞娜 李, 长明 李",
-      "publishedAt": "2026-10-12T00:00:00Z",
-      "date": "2026-10-12",
-      "year": "2026",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "工程科学与实践",
-      "url": "https://doi.org/10.63221/eesp.v2i04.1-7",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "工程科学与实践",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20261bdlt90,\n  title        = {{低温等离子体技术优化再生骨料混凝土界面结构}},\n  author       = {瑞娜 李 and 长明 李},\n  journal      = {工程科学与实践},\n  year         = {2026},\n  publisher    = {Evidence in Science Publishing House Limited},\n  doi          = {10.63221/eesp.v2i04.1-7},\n  url          = {https://doi.org/10.63221/eesp.v2i04.1-7},\n  language     = {zh},\n  abstract     = {{我国年产建筑垃圾已逾35亿吨，其中废弃混凝土占60\\%～70\\%，而再生骨料混凝土因界面过渡区微观缺陷造成的性能劣化，难以用于承重结构。研究探讨的核心问题是：低温等离子体表面改性能否从根本上强化再生骨料与水泥浆体的界面结合，从而突破其性能瓶颈。研究以表面改性理论与界面增强机理为框架，以某企业提供的拆除C30废弃混凝土再生骨料为对象，骨料经清洗、破碎分级与干燥后，在氧气低温等离子体环境中完成表面活化，按C30等级设计配合比，以50\\%～100\\%取代率制备混凝土试件；借助扫描电子显微镜-能谱分析、显微硬度测试与抗压强度试验，建立微观结构与宏观性能的跨尺度关联。结果表明：处理后骨料表面砂浆附着层厚度由2.1mm降至0.6mm，吸水率由6.8\\%降至4.2\\%，接触角由78°降至31°；界面过渡区宽度由65μm缩减至42μm，降幅35.4\\%，界面区显微硬度由68.5HV提升至89.2HV，Ca/Si比由1.8降至1.3；混凝土28d抗压强度由32.8MPa提高至38.5MPa，增幅17.4\\%，达到C35等级要求，优于传统化学改性方法的8\\%～15\\%。研究揭示了物理刻蚀与化学活化协同增强界面的作用机理，构建了“处理参数—表面特性—界面结构—宏观性能”跨尺度分析框架，为建筑垃圾资源化与土木工程可持续发展提供了新途径。}},\n}"
-    },
-    {
-      "id": "cn-1w2c0ri",
-      "doi": "10.67328/wslwpp0974",
-      "title": "低温等离子体在生鲜食品表面杀菌中的应用研究",
+      "id": "cn-1jo8rl4",
+      "doi": "10.3788/cjl251646",
+      "title": "Sn靶双脉冲激光等离子体极紫外辐射及碎屑特性研究",
       "abstract": "",
       "authors": [
-        "方晓晨"
+        "Wang Shaokang 王少康",
+        "Xie Zhuo 谢卓",
+        "Wen Zhilin 温智琳",
+        "Wang Chaohui 王朝辉",
+        "Pu Zhenwei 普振伟",
+        "Wang Junbiao 王俊彪",
+        "Dou Yinping 窦银萍",
+        "Lin Jingquan 林景全"
       ],
-      "authorLine": "方晓晨",
-      "publishedAt": "2026-09-22T00:00:00Z",
-      "date": "2026-09-22",
-      "year": "2026",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "数据期刊",
-      "url": "https://doi.org/10.67328/wslwpp0974",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "数据期刊",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20261w2c0ri,\n  title        = {{低温等离子体在生鲜食品表面杀菌中的应用研究}},\n  author       = {方晓晨},\n  journal      = {数据期刊},\n  year         = {2026},\n  publisher    = {Xinlan Culture Limited},\n  doi          = {10.67328/wslwpp0974},\n  url          = {https://doi.org/10.67328/wslwpp0974},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-rdbv2q",
-      "doi": "10.69979/3029-2808.26.05.061",
-      "title": "基于内切酶信号放大的双磁珠法与等离子体质谱联用测定循环肿瘤细胞",
-      "abstract": "",
-      "authors": [
-        "彭泳岚，陈晓燕，陈祥卓，李潇婷，肖博，李彬 殷锦柠"
-      ],
-      "authorLine": "彭泳岚，陈晓燕，陈祥卓，李潇婷，肖博，李彬 殷锦柠",
-      "publishedAt": "2026-05-20T00:00:00Z",
-      "date": "2026-05-20",
-      "year": "2026",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "医学研究",
-      "url": "https://doi.org/10.69979/3029-2808.26.05.061",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "医学研究",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2026rdbv2q,\n  title        = {{基于内切酶信号放大的双磁珠法与等离子体质谱联用测定循环肿瘤细胞}},\n  author       = {彭泳岚，陈晓燕，陈祥卓，李潇婷，肖博，李彬 殷锦柠},\n  journal      = {医学研究},\n  year         = {2026},\n  publisher    = {Singapore Juzhi Journal Publishing PTE. Ltd.},\n  doi          = {10.69979/3029-2808.26.05.061},\n  url          = {https://doi.org/10.69979/3029-2808.26.05.061},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-1m3gfao",
-      "doi": "10.1360/n072025-0749",
-      "title": "Theta极光动力学：磁层等离子体边界的电离层投影",
-      "abstract": "",
-      "authors": [
-        "陈 薪名",
-        "邢 赞扬",
-        "张 清和",
-        "张 永良",
-        "杨 惠根",
-        "LYONS L R",
-        "OKSAVIK K",
-        "MILAN S E",
-        "郭 瑞龙",
-        "徐 彤",
-        "唐 斌斌",
-        "王 翔宇",
-        "曾 祥耀",
-        "马 羽璋",
-        "王 勇",
-        "陆 盛",
-        "张 端",
-        "孙 艳炬"
-      ],
-      "authorLine": "陈 薪名, 邢 赞扬, 张 清和 等 18 位作者",
-      "publishedAt": "2026-05-07T00:00:00Z",
-      "date": "2026-05-07",
-      "year": "2026",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "SCIENTIA SINICA Terrae",
-      "url": "https://doi.org/10.1360/n072025-0749",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "SCIENTIA SINICA Terrae",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20261m3gfao,\n  title        = {{Theta极光动力学：磁层等离子体边界的电离层投影}},\n  author       = {陈 薪名 and 邢 赞扬 and 张 清和 and 张 永良 and 杨 惠根 and LYONS L R and OKSAVIK K and MILAN S E and 郭 瑞龙 and 徐 彤 and 唐 斌斌 and 王 翔宇 and 曾 祥耀 and 马 羽璋 and 王 勇 and 陆 盛 and 张 端 and 孙 艳炬},\n  journal      = {SCIENTIA SINICA Terrae},\n  year         = {2026},\n  publisher    = {Science China Press., Co. Ltd.},\n  doi          = {10.1360/n072025-0749},\n  url          = {https://doi.org/10.1360/n072025-0749},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-slgx3r",
-      "doi": "10.62836/environment.v3i1.1101",
-      "title": "基于等离子体技术的难处理危险废物无害化处置机理与工艺优化",
-      "abstract": "苏柳燕 无锡市固废环保处置有限公司，江苏无锡 摘要：本文首先对等离子体技术进行概述，阐述其定义、分类以及在废物处理中的作用原理；接着分析难处理危险废物的种类、特性以及当前处理技术存在的局限性；深入探讨等离子体技术的无害化处置机理，包括等离子体环境下的化学反应过程、对有机物的分解机制和对重金属的稳定化机制；详细介绍等离子体技术的工艺流程，涵盖等离子体反应器的设计与工作原理以及工艺参数优化；提出工艺优化策略，如等离子体炬功率与气体流量协同调控技术、多级等离子体系统处理复杂成分危废的工艺设计、基于机器学习的等离子体处理参数智能优化方法、提高处理效率的方法和减少能耗与成本的优化措施。",
-      "authors": [
-        "苏柳燕"
-      ],
-      "authorLine": "苏柳燕",
-      "publishedAt": "2026-03-30T00:00:00Z",
-      "date": "2026-03-30",
-      "year": "2026",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "环球资源与环境进展",
-      "url": "https://doi.org/10.62836/environment.v3i1.1101",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "环球资源与环境进展",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "diagnostic",
-        "industry",
-        "plasma"
-      ],
-      "bibtex": "@article{cn2026slgx3r,\n  title        = {{基于等离子体技术的难处理危险废物无害化处置机理与工艺优化}},\n  author       = {苏柳燕},\n  journal      = {环球资源与环境进展},\n  year         = {2026},\n  publisher    = {Global Science Publishing Pte. Ltd.},\n  doi          = {10.62836/environment.v3i1.1101},\n  url          = {https://doi.org/10.62836/environment.v3i1.1101},\n  language     = {zh},\n  abstract     = {{苏柳燕 无锡市固废环保处置有限公司，江苏无锡 摘要：本文首先对等离子体技术进行概述，阐述其定义、分类以及在废物处理中的作用原理；接着分析难处理危险废物的种类、特性以及当前处理技术存在的局限性；深入探讨等离子体技术的无害化处置机理，包括等离子体环境下的化学反应过程、对有机物的分解机制和对重金属的稳定化机制；详细介绍等离子体技术的工艺流程，涵盖等离子体反应器的设计与工作原理以及工艺参数优化；提出工艺优化策略，如等离子体炬功率与气体流量协同调控技术、多级等离子体系统处理复杂成分危废的工艺设计、基于机器学习的等离子体处理参数智能优化方法、提高处理效率的方法和减少能耗与成本的优化措施。}},\n}"
-    },
-    {
-      "id": "cn-133i6lf",
-      "doi": "10.3788/cjl260867",
-      "title": "等离子体高次谐波阿秒脉冲产生中预等离子体参数优化（特邀）",
-      "abstract": "",
-      "authors": [
-        "Meng Xianze 孟宪泽",
-        "Zhou Chuliang 周楚亮",
-        "Zhang Dongdong 张冬冬",
-        "Song Liwei 宋立伟",
-        "Zeng Zhinan 曾志男",
-        "Wang Jingwei 王精伟",
-        "Tian Ye 田野"
-      ],
-      "authorLine": "Meng Xianze 孟宪泽, Zhou Chuliang 周楚亮, Zhang Dongdong 张冬冬 等 7 位作者",
+      "authorLine": "Wang Shaokang 王少康, Xie Zhuo 谢卓, Wen Zhilin 温智琳 等 8 位作者",
       "publishedAt": "2026-01-01T00:00:00Z",
       "date": "2026-01-01",
       "year": "2026",
@@ -9851,7 +9830,7 @@
         "中文期刊"
       ],
       "journalRef": "Chinese Journal of Lasers",
-      "url": "https://doi.org/10.3788/cjl260867",
+      "url": "https://doi.org/10.3788/cjl251646",
       "pdfUrl": "",
       "source": "中文期刊",
       "sourceName": "Chinese Journal of Lasers",
@@ -9860,201 +9839,24 @@
       "topics": [
         "plasma"
       ],
-      "bibtex": "@article{cn2026133i6lf,\n  title        = {{等离子体高次谐波阿秒脉冲产生中预等离子体参数优化（特邀）}},\n  author       = {Meng Xianze 孟宪泽 and Zhou Chuliang 周楚亮 and Zhang Dongdong 张冬冬 and Song Liwei 宋立伟 and Zeng Zhinan 曾志男 and Wang Jingwei 王精伟 and Tian Ye 田野},\n  journal      = {Chinese Journal of Lasers},\n  year         = {2026},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/cjl260867},\n  url          = {https://doi.org/10.3788/cjl260867},\n  language     = {zh},\n}"
+      "bibtex": "@article{cn20261jo8rl4,\n  title        = {{Sn靶双脉冲激光等离子体极紫外辐射及碎屑特性研究}},\n  author       = {Wang Shaokang 王少康 and Xie Zhuo 谢卓 and Wen Zhilin 温智琳 and Wang Chaohui 王朝辉 and Pu Zhenwei 普振伟 and Wang Junbiao 王俊彪 and Dou Yinping 窦银萍 and Lin Jingquan 林景全},\n  journal      = {Chinese Journal of Lasers},\n  year         = {2026},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/cjl251646},\n  url          = {https://doi.org/10.3788/cjl251646},\n  language     = {zh},\n}"
     },
     {
-      "id": "cn-y8s6hq",
-      "doi": "10.64216/3080-1508.25.09.099",
-      "title": "基于等离子体动力学的电弧焊烟尘捕集与净化新方法探索",
-      "abstract": "",
-      "authors": [],
-      "authorLine": "未知作者",
-      "publishedAt": "2025-09-20T00:00:00Z",
-      "date": "2025-09-20",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "工程技术论坛",
-      "url": "https://doi.org/10.64216/3080-1508.25.09.099",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "工程技术论坛",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2025y8s6hq,\n  title        = {{基于等离子体动力学的电弧焊烟尘捕集与净化新方法探索}},\n  author       = {Unknown},\n  journal      = {工程技术论坛},\n  year         = {2025},\n  publisher    = {Hong Kong Anmai Publishing Co., Ltd.},\n  doi          = {10.64216/3080-1508.25.09.099},\n  url          = {https://doi.org/10.64216/3080-1508.25.09.099},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-1wpbzby",
-      "doi": "10.18686/cncest312",
-      "title": "等离子体技术在氢能源研究中的应用进展",
-      "abstract": "氢能源是实现碳中和目标的可选方案之一。在氢能源生产、运输、使用环节，等离子体技术都起到了一定的辅助作用。尤其是等离子体由可再生的电能激发产生，是产生氢能源的一种绿色可替代技术手段。本综述总结了近年来等离子体技术在氢能源领域的作用，重点介绍了等离子体在电解水制氢、裂解甲烷、裂解氨气和合成氨的作用。等离子体在辅助合成电解水催化剂的作用主要体现在为催化剂基底材料刻蚀微沟槽，制造催化剂空穴，增加原子修饰三个方面。等离子体在裂解甲烷和氨气得到氢气，合成氨三个方面的作用主要是联合催化剂提高工艺指标。鉴于等离子体制备催化剂的重要性，我们建议采用机器学习辅助高通量筛选获得最佳理论性能的催化剂结构之后，再使用等离子体针对性合成催化剂。与此同时，使用第一性原理计算阐释催化剂催化机理。",
-      "authors": [
-        "豆鹏飞",
-        "齐天戈",
-        "徐少锋",
-        "郭颖",
-        "石建军",
-        "钟晓霞"
-      ],
-      "authorLine": "豆鹏飞, 齐天戈, 徐少锋 等 6 位作者",
-      "publishedAt": "2025-04-30T00:00:00Z",
-      "date": "2025-04-30",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "清洁能源科学与技术",
-      "url": "https://doi.org/10.18686/cncest312",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "清洁能源科学与技术",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "diagnostic",
-        "plasma"
-      ],
-      "bibtex": "@article{cn20251wpbzby,\n  title        = {{等离子体技术在氢能源研究中的应用进展}},\n  author       = {豆鹏飞 and 齐天戈 and 徐少锋 and 郭颖 and 石建军 and 钟晓霞},\n  journal      = {清洁能源科学与技术},\n  year         = {2025},\n  publisher    = {Universe Scientific Publishing Pte. Ltd.},\n  doi          = {10.18686/cncest312},\n  url          = {https://doi.org/10.18686/cncest312},\n  language     = {zh},\n  abstract     = {{氢能源是实现碳中和目标的可选方案之一。在氢能源生产、运输、使用环节，等离子体技术都起到了一定的辅助作用。尤其是等离子体由可再生的电能激发产生，是产生氢能源的一种绿色可替代技术手段。本综述总结了近年来等离子体技术在氢能源领域的作用，重点介绍了等离子体在电解水制氢、裂解甲烷、裂解氨气和合成氨的作用。等离子体在辅助合成电解水催化剂的作用主要体现在为催化剂基底材料刻蚀微沟槽，制造催化剂空穴，增加原子修饰三个方面。等离子体在裂解甲烷和氨气得到氢气，合成氨三个方面的作用主要是联合催化剂提高工艺指标。鉴于等离子体制备催化剂的重要性，我们建议采用机器学习辅助高通量筛选获得最佳理论性能的催化剂结构之后，再使用等离子体针对性合成催化剂。与此同时，使用第一性原理计算阐释催化剂催化机理。}},\n}"
-    },
-    {
-      "id": "cn-up63eg",
-      "doi": "10.18686/cncest329",
-      "title": "低温等离子体在水系锌离子电池关键材料改性中的应用研究综述",
-      "abstract": "在全球能源转型的背景下，锌离子电池（ZIBs）因其环境友好、成本低廉及安全性高等特点而受到广泛关注。然而，ZIBs的发展面临着一系列挑战，包括锌枝晶生长、正极材料性能衰退以及电极/电解质界面副反应等。这些问题的解决很大程度上依赖于ZIBs关键材料性能的提升。低温等离子体（LTP）技术，凭借其高能、高活性、低温和高效等特点，展现出工艺调控能力强、适用范围广泛、操作条件温和、环境友好等优势，为ZIBs关键材料的改性提供了创新方案。本文综述了LTP技术在锌负极、正极材料及隔膜等ZIBs关键材料改性中的应用，重点阐述了LTP改性技术对锌负极电化学性能的优化。最后，论文展望了LTP技术在ZIBs关键材料改性中面临的问题、挑战和下一步的努力方向。",
-      "authors": [
-        "齐琪",
-        "郭雅楠",
-        "黄晨佩",
-        "范宸宇",
-        "徐静静",
-        "遇鑫遥"
-      ],
-      "authorLine": "齐琪, 郭雅楠, 黄晨佩 等 6 位作者",
-      "publishedAt": "2025-04-15T00:00:00Z",
-      "date": "2025-04-15",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "清洁能源科学与技术",
-      "url": "https://doi.org/10.18686/cncest329",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "清洁能源科学与技术",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2025up63eg,\n  title        = {{低温等离子体在水系锌离子电池关键材料改性中的应用研究综述}},\n  author       = {齐琪 and 郭雅楠 and 黄晨佩 and 范宸宇 and 徐静静 and 遇鑫遥},\n  journal      = {清洁能源科学与技术},\n  year         = {2025},\n  publisher    = {Universe Scientific Publishing Pte. Ltd.},\n  doi          = {10.18686/cncest329},\n  url          = {https://doi.org/10.18686/cncest329},\n  language     = {zh},\n  abstract     = {{在全球能源转型的背景下，锌离子电池（ZIBs）因其环境友好、成本低廉及安全性高等特点而受到广泛关注。然而，ZIBs的发展面临着一系列挑战，包括锌枝晶生长、正极材料性能衰退以及电极/电解质界面副反应等。这些问题的解决很大程度上依赖于ZIBs关键材料性能的提升。低温等离子体（LTP）技术，凭借其高能、高活性、低温和高效等特点，展现出工艺调控能力强、适用范围广泛、操作条件温和、环境友好等优势，为ZIBs关键材料的改性提供了创新方案。本文综述了LTP技术在锌负极、正极材料及隔膜等ZIBs关键材料改性中的应用，重点阐述了LTP改性技术对锌负极电化学性能的优化。最后，论文展望了LTP技术在ZIBs关键材料改性中面临的问题、挑战和下一步的努力方向。}},\n}"
-    },
-    {
-      "id": "cn-1wq09fj",
-      "doi": "10.18686/cncest368",
-      "title": "非均匀磁场中多匝螺旋天线耦合的螺旋波等离子体蓝芯放电特性",
-      "abstract": "本研究采用四匝螺旋天线在非均匀磁场中产生高密度螺旋波等离子体。通过调整天线的轴向位置（6 cm、12 cm 和 18 cm），可分别实现7.69 G、30.77 G和123.08 G的磁场强度。实验发现，在300 W射频功率和18 cm天线位置条件下出现了蓝芯现象。蓝芯模式下，600 W时等离子体密度可达2 × 1019 m−3，天线耦合效率达90%。基于放电诊断结果，本文进一步讨论了功率耦合机制。",
-      "authors": [
-        "孙萌",
-        "尹贤轶",
-        "张天亮",
-        "魏仁泽",
-        "刘忠伟",
-        "张海宝"
-      ],
-      "authorLine": "孙萌, 尹贤轶, 张天亮 等 6 位作者",
-      "publishedAt": "2025-04-10T00:00:00Z",
-      "date": "2025-04-10",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "清洁能源科学与技术",
-      "url": "https://doi.org/10.18686/cncest368",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "清洁能源科学与技术",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "diagnostic",
-        "plasma"
-      ],
-      "bibtex": "@article{cn20251wq09fj,\n  title        = {{非均匀磁场中多匝螺旋天线耦合的螺旋波等离子体蓝芯放电特性}},\n  author       = {孙萌 and 尹贤轶 and 张天亮 and 魏仁泽 and 刘忠伟 and 张海宝},\n  journal      = {清洁能源科学与技术},\n  year         = {2025},\n  publisher    = {Universe Scientific Publishing Pte. Ltd.},\n  doi          = {10.18686/cncest368},\n  url          = {https://doi.org/10.18686/cncest368},\n  language     = {zh},\n  abstract     = {{本研究采用四匝螺旋天线在非均匀磁场中产生高密度螺旋波等离子体。通过调整天线的轴向位置（6 cm、12 cm 和 18 cm），可分别实现7.69 G、30.77 G和123.08 G的磁场强度。实验发现，在300 W射频功率和18 cm天线位置条件下出现了蓝芯现象。蓝芯模式下，600 W时等离子体密度可达2 × 1019 m−3，天线耦合效率达90\\%。基于放电诊断结果，本文进一步讨论了功率耦合机制。}},\n}"
-    },
-    {
-      "id": "cn-1hz7fj0",
-      "doi": "10.70693/cjst.v1i1.733",
-      "title": "微波消解-电感耦合等离子体质谱法快速检测土壤中12种重金属",
-      "abstract": "摘 要：为建立土壤中多种重金属元素的高效检测方法，本研究采用硝酸-盐酸-氢氟酸-高氯酸四酸消解体系结合电感耦合等离子体质谱（ICP-MS）技术，实现了土壤样品中镉（Cd）、钴（Co）、铜（Cu）、铬（Cr）、锰（Mn）、镍（Ni）、铅（Pb）、锌（Zn）、钒（V）、砷（As）、钼（Mo）、锑（Sb）等12种重金属元素的同时测定。通过优化样品前处理消解程序及ICP-MS的射频功率、雾化气流速等关键参数，并引入内标元素（185Re、¹⁰³Rh）校正基体干扰，显著提升了方法稳定性和内标回收率。实验表明：各元素校准曲线线性良好（相关系数R²＞0.999），方法检出限为0.01～0.5 mg/kg，加标回收率为75.7%～112%，相对标准偏差（RSD）为2.7%～5.2%。采用国家一级土壤成分分析标准物质（GBW07407）验证方法正确度，测定值均在标准值质控范围内。本方法灵敏度高、重复性好，可为土壤环境监测及污染风险评估提供可靠技术支撑，适用于大批量土壤样品的多元素同步快速检测 基金项目：上海市环境科学研究院创新基金（CX2021180327）",
-      "authors": [
-        "夏兵"
-      ],
-      "authorLine": "夏兵",
-      "publishedAt": "2025-04-02T00:00:00Z",
-      "date": "2025-04-02",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "中国科学与技术学报",
-      "url": "https://doi.org/10.70693/cjst.v1i1.733",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "中国科学与技术学报",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20251hz7fj0,\n  title        = {{微波消解-电感耦合等离子体质谱法快速检测土壤中12种重金属}},\n  author       = {夏兵},\n  journal      = {中国科学与技术学报},\n  year         = {2025},\n  publisher    = {Wisvora Publishing},\n  doi          = {10.70693/cjst.v1i1.733},\n  url          = {https://doi.org/10.70693/cjst.v1i1.733},\n  language     = {zh},\n  abstract     = {{摘 要：为建立土壤中多种重金属元素的高效检测方法，本研究采用硝酸-盐酸-氢氟酸-高氯酸四酸消解体系结合电感耦合等离子体质谱（ICP-MS）技术，实现了土壤样品中镉（Cd）、钴（Co）、铜（Cu）、铬（Cr）、锰（Mn）、镍（Ni）、铅（Pb）、锌（Zn）、钒（V）、砷（As）、钼（Mo）、锑（Sb）等12种重金属元素的同时测定。通过优化样品前处理消解程序及ICP-MS的射频功率、雾化气流速等关键参数，并引入内标元素（185Re、¹⁰³Rh）校正基体干扰，显著提升了方法稳定性和内标回收率。实验表明：各元素校准曲线线性良好（相关系数R²＞0.999），方法检出限为0.01～0.5 mg/kg，加标回收率为75.7\\%～112\\%，相对标准偏差（RSD）为2.7\\%～5.2\\%。采用国家一级土壤成分分析标准物质（GBW07407）验证方法正确度，测定值均在标准值质控范围内。本方法灵敏度高、重复性好，可为土壤环境监测及污染风险评估提供可靠技术支撑，适用于大批量土壤样品的多元素同步快速检测 基金项目：上海市环境科学研究院创新基金（CX2021180327）}},\n}"
-    },
-    {
-      "id": "cn-w9uvbk",
-      "doi": "10.61369/mrp.12721",
-      "title": "低温等离子体灭菌器配合全程质控管理对消毒供应室器械灭菌效果及医院感染发生率的影响研究",
-      "abstract": "目的：研究消毒供应室开展低温等离子体灭菌器+全程质控管理的方案的积极意义。方法：在本院的消毒供应室选择300件器械，以随机数字表法进行前瞻性的分组，共有两个组别，件数平均分配，对照组与研究组各150件，两组主要差别在于采取了常规管理方案和低温等离子体灭菌器+全程质控的整体联合计划，评估器械合格率、医院感染率（院感）及满意度等指标。结果：研究组的灭菌合格情况可达优标准（97.33%），其余回收99.33%、清洗98.67%、灭菌100.00%、包装100.00%、发放99.33%等环节的合格率也比较高，且该组中没有发生明显的因医疗器械导致的事故，总发生率1.33%低，两组满意度也有显著差异，依旧为研究组显著偏高，P",
-      "authors": [
-        "宋 春琴"
-      ],
-      "authorLine": "宋 春琴",
-      "publishedAt": "2025-02-20T00:00:00Z",
-      "date": "2025-02-20",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Medical Research and Practice",
-      "url": "https://doi.org/10.61369/mrp.12721",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Medical Research and Practice",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2025w9uvbk,\n  title        = {{低温等离子体灭菌器配合全程质控管理对消毒供应室器械灭菌效果及医院感染发生率的影响研究}},\n  author       = {宋 春琴},\n  journal      = {Medical Research and Practice},\n  year         = {2025},\n  publisher    = {Art and Design Press},\n  doi          = {10.61369/mrp.12721},\n  url          = {https://doi.org/10.61369/mrp.12721},\n  language     = {zh},\n  abstract     = {{目的：研究消毒供应室开展低温等离子体灭菌器+全程质控管理的方案的积极意义。方法：在本院的消毒供应室选择300件器械，以随机数字表法进行前瞻性的分组，共有两个组别，件数平均分配，对照组与研究组各150件，两组主要差别在于采取了常规管理方案和低温等离子体灭菌器+全程质控的整体联合计划，评估器械合格率、医院感染率（院感）及满意度等指标。结果：研究组的灭菌合格情况可达优标准（97.33\\%），其余回收99.33\\%、清洗98.67\\%、灭菌100.00\\%、包装100.00\\%、发放99.33\\%等环节的合格率也比较高，且该组中没有发生明显的因医疗器械导致的事故，总发生率1.33\\%低，两组满意度也有显著差异，依旧为研究组显著偏高，P}},\n}"
-    },
-    {
-      "id": "cn-1zf4ra",
-      "doi": "10.3788/gzxb20255401.0130005",
-      "title": "等离子体调制在气体成丝激发太赫兹波中的影响",
+      "id": "cn-oxlpm5",
+      "doi": "10.3788/cjl241226",
+      "title": "激光等离子体去除熔石英表面缺陷层实验研究",
       "abstract": "",
       "authors": [
-        "GUO Huicheng 郭惠成",
-        "LIU Chengpu 刘呈普"
+        "Xie Zhun 谢准",
+        "Qiu Rong 邱荣",
+        "Shi Jinfang 史晋芳",
+        "Zhou Qiang 周强",
+        "Zhang Liqing 张丽卿",
+        "Zhou Lei 周磊",
+        "Guo Decheng 郭德成",
+        "Wang Jianxin 王建新"
       ],
-      "authorLine": "GUO Huicheng 郭惠成, LIU Chengpu 刘呈普",
+      "authorLine": "Xie Zhun 谢准, Qiu Rong 邱荣, Shi Jinfang 史晋芳 等 8 位作者",
       "publishedAt": "2025-01-01T00:00:00Z",
       "date": "2025-01-01",
       "year": "2025",
@@ -10062,34 +9864,30 @@
       "categories": [
         "中文期刊"
       ],
-      "journalRef": "ACTA PHOTONICA SINICA",
-      "url": "https://doi.org/10.3788/gzxb20255401.0130005",
+      "journalRef": "Chinese Journal of Lasers",
+      "url": "https://doi.org/10.3788/cjl241226",
       "pdfUrl": "",
       "source": "中文期刊",
-      "sourceName": "ACTA PHOTONICA SINICA",
+      "sourceName": "Chinese Journal of Lasers",
       "sourceId": "cnjournal",
       "lang": "zh",
       "topics": [
         "plasma"
       ],
-      "bibtex": "@article{cn20251zf4ra,\n  title        = {{等离子体调制在气体成丝激发太赫兹波中的影响}},\n  author       = {GUO Huicheng 郭惠成 and LIU Chengpu 刘呈普},\n  journal      = {ACTA PHOTONICA SINICA},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/gzxb20255401.0130005},\n  url          = {https://doi.org/10.3788/gzxb20255401.0130005},\n  language     = {zh},\n}"
+      "bibtex": "@article{cn2025oxlpm5,\n  title        = {{激光等离子体去除熔石英表面缺陷层实验研究}},\n  author       = {Xie Zhun 谢准 and Qiu Rong 邱荣 and Shi Jinfang 史晋芳 and Zhou Qiang 周强 and Zhang Liqing 张丽卿 and Zhou Lei 周磊 and Guo Decheng 郭德成 and Wang Jianxin 王建新},\n  journal      = {Chinese Journal of Lasers},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/cjl241226},\n  url          = {https://doi.org/10.3788/cjl241226},\n  language     = {zh},\n}"
     },
     {
-      "id": "cn-dvt1c3",
-      "doi": "10.3788/lop250929",
-      "title": "等离子体光子晶体及其拓扑特性的研究进展（特邀）",
+      "id": "cn-1a7qx0t",
+      "doi": "10.3788/cjl251003",
+      "title": "基于行波天线模型与激光等离子体光丝阵列的太赫兹辐射方向性调控研究（特邀）",
       "abstract": "",
       "authors": [
-        "Li Jianfei 李健飞",
-        "Yang Chengxi 杨承熹",
-        "Liu Ziyi 刘子逸",
-        "Chen Chen 陈晨",
-        "Yao Jingfeng 姚静锋",
-        "Zhou Zhongxiang 周忠祥",
-        "Wu Xiaohong 吴晓宏",
-        "Yuan Chengxun 袁承勋"
+        "Yang Jiajun 杨佳俊",
+        "Zhu Feifan 朱非凡",
+        "Lao Li 劳力",
+        "Zhao Jiayu 赵佳宇"
       ],
-      "authorLine": "Li Jianfei 李健飞, Yang Chengxi 杨承熹, Liu Ziyi 刘子逸 等 8 位作者",
+      "authorLine": "Yang Jiajun 杨佳俊, Zhu Feifan 朱非凡, Lao Li 劳力 等 4 位作者",
       "publishedAt": "2025-01-01T00:00:00Z",
       "date": "2025-01-01",
       "year": "2025",
@@ -10097,180 +9895,17 @@
       "categories": [
         "中文期刊"
       ],
-      "journalRef": "Laser &amp; Optoelectronics Progress",
-      "url": "https://doi.org/10.3788/lop250929",
+      "journalRef": "Chinese Journal of Lasers",
+      "url": "https://doi.org/10.3788/cjl251003",
       "pdfUrl": "",
       "source": "中文期刊",
-      "sourceName": "Laser &amp; Optoelectronics Progress",
+      "sourceName": "Chinese Journal of Lasers",
       "sourceId": "cnjournal",
       "lang": "zh",
       "topics": [
         "plasma"
       ],
-      "bibtex": "@article{cn2025dvt1c3,\n  title        = {{等离子体光子晶体及其拓扑特性的研究进展（特邀）}},\n  author       = {Li Jianfei 李健飞 and Yang Chengxi 杨承熹 and Liu Ziyi 刘子逸 and Chen Chen 陈晨 and Yao Jingfeng 姚静锋 and Zhou Zhongxiang 周忠祥 and Wu Xiaohong 吴晓宏 and Yuan Chengxun 袁承勋},\n  journal      = {Laser \\&amp; Optoelectronics Progress},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/lop250929},\n  url          = {https://doi.org/10.3788/lop250929},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-1293ve4",
-      "doi": "10.3788/lop241751",
-      "title": "基于局域表面等离子体双通道光子晶体光纤传感器",
-      "abstract": "",
-      "authors": [
-        "Yang Yanxin 杨颜新",
-        "Sun Hao 孙浩",
-        "Xi Jiawei 席佳伟",
-        "Deng Li 邓理",
-        "Liu Xin 刘欣",
-        "Jian Chaochao 见超超",
-        "Li Xiang 李想",
-        "Li Jinze 李金泽"
-      ],
-      "authorLine": "Yang Yanxin 杨颜新, Sun Hao 孙浩, Xi Jiawei 席佳伟 等 8 位作者",
-      "publishedAt": "2025-01-01T00:00:00Z",
-      "date": "2025-01-01",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Laser &amp; Optoelectronics Progress",
-      "url": "https://doi.org/10.3788/lop241751",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Laser &amp; Optoelectronics Progress",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20251293ve4,\n  title        = {{基于局域表面等离子体双通道光子晶体光纤传感器}},\n  author       = {Yang Yanxin 杨颜新 and Sun Hao 孙浩 and Xi Jiawei 席佳伟 and Deng Li 邓理 and Liu Xin 刘欣 and Jian Chaochao 见超超 and Li Xiang 李想 and Li Jinze 李金泽},\n  journal      = {Laser \\&amp; Optoelectronics Progress},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/lop241751},\n  url          = {https://doi.org/10.3788/lop241751},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-1hvnh85",
-      "doi": "10.3788/aos241466",
-      "title": "基于等离子体的相对论激光偏振调控元件模拟",
-      "abstract": "",
-      "authors": [
-        "Zhuang Jianzhou 庄建州",
-        "Zhao Make 赵马克",
-        "Liu Zhe 刘哲",
-        "Peng Wenjie 彭文杰",
-        "Sun Haofan 孙浩帆",
-        "Chen Xiang 陈翔",
-        "Leng Yuxin 冷雨欣",
-        "Bin Jianhui 宾建辉"
-      ],
-      "authorLine": "Zhuang Jianzhou 庄建州, Zhao Make 赵马克, Liu Zhe 刘哲 等 8 位作者",
-      "publishedAt": "2025-01-01T00:00:00Z",
-      "date": "2025-01-01",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Acta Optica Sinica",
-      "url": "https://doi.org/10.3788/aos241466",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Acta Optica Sinica",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20251hvnh85,\n  title        = {{基于等离子体的相对论激光偏振调控元件模拟}},\n  author       = {Zhuang Jianzhou 庄建州 and Zhao Make 赵马克 and Liu Zhe 刘哲 and Peng Wenjie 彭文杰 and Sun Haofan 孙浩帆 and Chen Xiang 陈翔 and Leng Yuxin 冷雨欣 and Bin Jianhui 宾建辉},\n  journal      = {Acta Optica Sinica},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/aos241466},\n  url          = {https://doi.org/10.3788/aos241466},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-fyaqd4",
-      "doi": "10.3788/aos250881",
-      "title": "基于双参数调控等离子体策略制备金刚石的光谱研究",
-      "abstract": "",
-      "authors": [
-        "Cao Wei 曹为",
-        "Gao Deng 高登",
-        "Zhang Hao 张昊",
-        "Zhang Yu 张宇",
-        "Huang Gehao 黄戈豪",
-        "Ma Zhibin 马志斌"
-      ],
-      "authorLine": "Cao Wei 曹为, Gao Deng 高登, Zhang Hao 张昊 等 6 位作者",
-      "publishedAt": "2025-01-01T00:00:00Z",
-      "date": "2025-01-01",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Acta Optica Sinica",
-      "url": "https://doi.org/10.3788/aos250881",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Acta Optica Sinica",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2025fyaqd4,\n  title        = {{基于双参数调控等离子体策略制备金刚石的光谱研究}},\n  author       = {Cao Wei 曹为 and Gao Deng 高登 and Zhang Hao 张昊 and Zhang Yu 张宇 and Huang Gehao 黄戈豪 and Ma Zhibin 马志斌},\n  journal      = {Acta Optica Sinica},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/aos250881},\n  url          = {https://doi.org/10.3788/aos250881},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-a5mu8k",
-      "doi": "10.3788/lop242211",
-      "title": "空间束缚等离子体极紫外宽带光源高转换效率实验研究",
-      "abstract": "",
-      "authors": [
-        "He Liang 何梁",
-        "Hu Zhenlin 胡桢麟",
-        "Wang Tianze 王天泽",
-        "Lin Nan 林楠",
-        "Leng Yuxin 冷雨欣"
-      ],
-      "authorLine": "He Liang 何梁, Hu Zhenlin 胡桢麟, Wang Tianze 王天泽 等 5 位作者",
-      "publishedAt": "2025-01-01T00:00:00Z",
-      "date": "2025-01-01",
-      "year": "2025",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Laser &amp; Optoelectronics Progress",
-      "url": "https://doi.org/10.3788/lop242211",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Laser &amp; Optoelectronics Progress",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2025a5mu8k,\n  title        = {{空间束缚等离子体极紫外宽带光源高转换效率实验研究}},\n  author       = {He Liang 何梁 and Hu Zhenlin 胡桢麟 and Wang Tianze 王天泽 and Lin Nan 林楠 and Leng Yuxin 冷雨欣},\n  journal      = {Laser \\&amp; Optoelectronics Progress},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/lop242211},\n  url          = {https://doi.org/10.3788/lop242211},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-15uh170",
-      "doi": "10.61369/mrp.10020",
-      "title": "等离子体诱导癌细胞氧化应激：抗癌新突破",
-      "abstract": "本文全面概述了等离子体技术在癌症治疗中的应用，包括等离子体的定义、形成、独特性质和应用。重点探究了等离子体诱导癌细胞氧化应激的机制，以及癌细胞的应激防御与适应过程。通过体外细胞实验和体内动物实验，验证了等离子体对癌细胞的杀伤作用，并探讨了等离子体与传统治疗方法的联合应用。同时，文章也讨论了等离子体疗法在临床应用中的现状、挑战以及优化创新策略，为等离子体抗癌治疗的发展提供了科学依据。",
-      "authors": [
-        "白 洁"
-      ],
-      "authorLine": "白 洁",
-      "publishedAt": "2024-10-20T00:00:00Z",
-      "date": "2024-10-20",
-      "year": "2024",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Medical Research and Practice",
-      "url": "https://doi.org/10.61369/mrp.10020",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Medical Research and Practice",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn202415uh170,\n  title        = {{等离子体诱导癌细胞氧化应激：抗癌新突破}},\n  author       = {白 洁},\n  journal      = {Medical Research and Practice},\n  year         = {2024},\n  publisher    = {Art and Design Press},\n  doi          = {10.61369/mrp.10020},\n  url          = {https://doi.org/10.61369/mrp.10020},\n  language     = {zh},\n  abstract     = {{本文全面概述了等离子体技术在癌症治疗中的应用，包括等离子体的定义、形成、独特性质和应用。重点探究了等离子体诱导癌细胞氧化应激的机制，以及癌细胞的应激防御与适应过程。通过体外细胞实验和体内动物实验，验证了等离子体对癌细胞的杀伤作用，并探讨了等离子体与传统治疗方法的联合应用。同时，文章也讨论了等离子体疗法在临床应用中的现状、挑战以及优化创新策略，为等离子体抗癌治疗的发展提供了科学依据。}},\n}"
+      "bibtex": "@article{cn20251a7qx0t,\n  title        = {{基于行波天线模型与激光等离子体光丝阵列的太赫兹辐射方向性调控研究（特邀）}},\n  author       = {Yang Jiajun 杨佳俊 and Zhu Feifan 朱非凡 and Lao Li 劳力 and Zhao Jiayu 赵佳宇},\n  journal      = {Chinese Journal of Lasers},\n  year         = {2025},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/cjl251003},\n  url          = {https://doi.org/10.3788/cjl251003},\n  language     = {zh},\n}"
     },
     {
       "id": "cn-x5pijj",
@@ -10303,139 +9938,14 @@
       "bibtex": "@article{cn2024x5pijj,\n  title        = {{尘埃等离子体中的同构线与同构不变量}},\n  author       = {Yu Nichen and Huang Dong and Feng Yan},\n  journal      = {SCIENTIA SINICA Physica, Mechanica \\&amp; Astronomica},\n  year         = {2024},\n  publisher    = {Science China Press., Co. Ltd.},\n  doi          = {10.1360/sspma-2024-0284},\n  url          = {https://doi.org/10.1360/sspma-2024-0284},\n  language     = {zh},\n}"
     },
     {
-      "id": "cn-fvpgl9",
-      "doi": "10.1360/tb-2023-1019",
-      "title": "夸克胶子等离子体的手征与自旋物理",
+      "id": "cn-14rifec",
+      "doi": "10.3788/lop242343",
+      "title": "追忆我国激光聚变领路人、创刊主编邓锡铭院士——《激光与光电子学进展》创刊60周年",
       "abstract": "",
       "authors": [
-        "Wang Shuai",
-        "Huang Xuguang"
+        "《 Jiguangyuguangdianzixuejinzhan》bianjibu 《激光与光电子学进展》编辑部"
       ],
-      "authorLine": "Wang Shuai, Huang Xuguang",
-      "publishedAt": "2024-04-01T00:00:00Z",
-      "date": "2024-04-01",
-      "year": "2024",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Chinese Science Bulletin",
-      "url": "https://doi.org/10.1360/tb-2023-1019",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Chinese Science Bulletin",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2024fvpgl9,\n  title        = {{夸克胶子等离子体的手征与自旋物理}},\n  author       = {Wang Shuai and Huang Xuguang},\n  journal      = {Chinese Science Bulletin},\n  year         = {2024},\n  publisher    = {Science China Press., Co. Ltd.},\n  doi          = {10.1360/tb-2023-1019},\n  url          = {https://doi.org/10.1360/tb-2023-1019},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-e7w731",
-      "doi": "10.18686/cncest.v2i1.153",
-      "title": "冷等离子体催化剂合成与改性研究综述",
-      "abstract": "冷等离子体在能源储存和转换领域得到了广泛的研究和开发，主要集中在其辅助催化剂合成、表面改性、引入杂原子、产生缺陷和空位、改善催化剂分散性以及减小颗粒尺寸等方面。与传统的煅烧和化学方法相比，冷等离子体的能量可以在处理过程中直接传递到催化剂和载体，从而通过改变催化剂的内部结构和表面形态来改善负载催化剂和载体之间的相互作用。因此，这些特性使得冷等离子体在催化剂合成和改性方面相当绿色、安全和高效。本文分析了各种冷等离子体技术的特点和应用，以及冷等离子体技术与热力学原理对催化剂的协同处理。根据目前的研究进展，本文对利用冷等离子体合成和改性催化剂进行了总结和展望。",
-      "authors": [
-        "田庆彬",
-        "毕岚森",
-        "林淑燕",
-        "高江姗",
-        "何燕"
-      ],
-      "authorLine": "田庆彬, 毕岚森, 林淑燕 等 5 位作者",
-      "publishedAt": "2024-03-29T00:00:00Z",
-      "date": "2024-03-29",
-      "year": "2024",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "清洁能源科学与技术",
-      "url": "https://doi.org/10.18686/cncest.v2i1.153",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "清洁能源科学与技术",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2024e7w731,\n  title        = {{冷等离子体催化剂合成与改性研究综述}},\n  author       = {田庆彬 and 毕岚森 and 林淑燕 and 高江姗 and 何燕},\n  journal      = {清洁能源科学与技术},\n  year         = {2024},\n  publisher    = {Universe Scientific Publishing Pte. Ltd.},\n  doi          = {10.18686/cncest.v2i1.153},\n  url          = {https://doi.org/10.18686/cncest.v2i1.153},\n  language     = {zh},\n  abstract     = {{冷等离子体在能源储存和转换领域得到了广泛的研究和开发，主要集中在其辅助催化剂合成、表面改性、引入杂原子、产生缺陷和空位、改善催化剂分散性以及减小颗粒尺寸等方面。与传统的煅烧和化学方法相比，冷等离子体的能量可以在处理过程中直接传递到催化剂和载体，从而通过改变催化剂的内部结构和表面形态来改善负载催化剂和载体之间的相互作用。因此，这些特性使得冷等离子体在催化剂合成和改性方面相当绿色、安全和高效。本文分析了各种冷等离子体技术的特点和应用，以及冷等离子体技术与热力学原理对催化剂的协同处理。根据目前的研究进展，本文对利用冷等离子体合成和改性催化剂进行了总结和展望。}},\n}"
-    },
-    {
-      "id": "cn-g6ghvs",
-      "doi": "10.1360/tb-2023-1096",
-      "title": "半导体纳米晶体的冷等离子体合成：原理、进展和展望",
-      "abstract": "",
-      "authors": [
-        "Shu Zhou",
-        "Mu Yuncheng",
-        "Yuhao Xie",
-        "Pingqi Gao"
-      ],
-      "authorLine": "Shu Zhou, Mu Yuncheng, Yuhao Xie 等 4 位作者",
-      "publishedAt": "2024-03-01T00:00:00Z",
-      "date": "2024-03-01",
-      "year": "2024",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Chinese Science Bulletin",
-      "url": "https://doi.org/10.1360/tb-2023-1096",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Chinese Science Bulletin",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn2024g6ghvs,\n  title        = {{半导体纳米晶体的冷等离子体合成：原理、进展和展望}},\n  author       = {Shu Zhou and Mu Yuncheng and Yuhao Xie and Pingqi Gao},\n  journal      = {Chinese Science Bulletin},\n  year         = {2024},\n  publisher    = {Science China Press., Co. Ltd.},\n  doi          = {10.1360/tb-2023-1096},\n  url          = {https://doi.org/10.1360/tb-2023-1096},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-1a0q6kw",
-      "doi": "10.3788/aos240479",
-      "title": "等离子体光纤光栅超痕量汞离子传感器",
-      "abstract": "",
-      "authors": [
-        "Wang Fang 王芳",
-        "Lian Lanqi 廉岚淇",
-        "Lu Mengdi 卢梦迪",
-        "Zhang Yang 张扬"
-      ],
-      "authorLine": "Wang Fang 王芳, Lian Lanqi 廉岚淇, Lu Mengdi 卢梦迪 等 4 位作者",
-      "publishedAt": "2024-01-01T00:00:00Z",
-      "date": "2024-01-01",
-      "year": "2024",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Acta Optica Sinica",
-      "url": "https://doi.org/10.3788/aos240479",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Acta Optica Sinica",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20241a0q6kw,\n  title        = {{等离子体光纤光栅超痕量汞离子传感器}},\n  author       = {Wang Fang 王芳 and Lian Lanqi 廉岚淇 and Lu Mengdi 卢梦迪 and Zhang Yang 张扬},\n  journal      = {Acta Optica Sinica},\n  year         = {2024},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/aos240479},\n  url          = {https://doi.org/10.3788/aos240479},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-qix2bq",
-      "doi": "10.3788/lop231857",
-      "title": "金纳米粒子增强表面等离子体共振传感",
-      "abstract": "",
-      "authors": [
-        "Shi Weihua 施伟华",
-        "Wang Huajin 王华晋",
-        "Shangguan Mingyu 上官铭宇"
-      ],
-      "authorLine": "Shi Weihua 施伟华, Wang Huajin 王华晋, Shangguan Mingyu 上官铭宇",
+      "authorLine": "《 Jiguangyuguangdianzixuejinzhan》bianjibu 《激光与光电子学进展》编辑部",
       "publishedAt": "2024-01-01T00:00:00Z",
       "date": "2024-01-01",
       "year": "2024",
@@ -10444,31 +9954,31 @@
         "中文期刊"
       ],
       "journalRef": "Laser &amp; Optoelectronics Progress",
-      "url": "https://doi.org/10.3788/lop231857",
+      "url": "https://doi.org/10.3788/lop242343",
       "pdfUrl": "",
       "source": "中文期刊",
       "sourceName": "Laser &amp; Optoelectronics Progress",
       "sourceId": "cnjournal",
       "lang": "zh",
       "topics": [
-        "plasma"
+        "inertial"
       ],
-      "bibtex": "@article{cn2024qix2bq,\n  title        = {{金纳米粒子增强表面等离子体共振传感}},\n  author       = {Shi Weihua 施伟华 and Wang Huajin 王华晋 and Shangguan Mingyu 上官铭宇},\n  journal      = {Laser \\&amp; Optoelectronics Progress},\n  year         = {2024},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/lop231857},\n  url          = {https://doi.org/10.3788/lop231857},\n  language     = {zh},\n}"
+      "bibtex": "@article{cn202414rifec,\n  title        = {{追忆我国激光聚变领路人、创刊主编邓锡铭院士——《激光与光电子学进展》创刊60周年}},\n  author       = {《 Jiguangyuguangdianzixuejinzhan》bianjibu 《激光与光电子学进展》编辑部},\n  journal      = {Laser \\&amp; Optoelectronics Progress},\n  year         = {2024},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/lop242343},\n  url          = {https://doi.org/10.3788/lop242343},\n  language     = {zh},\n}"
     },
     {
-      "id": "cn-han5mt",
-      "doi": "10.3788/cjl240799",
-      "title": "基于狄拉克半金属的混合等离子体宽带可调谐太赫兹波导",
+      "id": "cn-hp8w9k",
+      "doi": "10.3788/cjl231086",
+      "title": "激光等离子体爆轰波血栓推进机理的数值模拟研究",
       "abstract": "",
       "authors": [
-        "Dai Zijie 戴子杰",
-        "Lai Longhao 赖隆浩",
-        "Pan Eryi 潘尔怡",
-        "Ye Yunxia 叶云霞",
-        "Chen Mingyang 陈明阳",
-        "Huang Zhiming 黄志明"
+        "Ge Yang 葛杨",
+        "Li Hanyang 李寒阳",
+        "Wang Hongtao 王鸿涛",
+        "Chen Ying 陈营",
+        "Yang Xulong 杨旭龙",
+        "Zhou Gaoqian 周高仟"
       ],
-      "authorLine": "Dai Zijie 戴子杰, Lai Longhao 赖隆浩, Pan Eryi 潘尔怡 等 6 位作者",
+      "authorLine": "Ge Yang 葛杨, Li Hanyang 李寒阳, Wang Hongtao 王鸿涛 等 6 位作者",
       "publishedAt": "2024-01-01T00:00:00Z",
       "date": "2024-01-01",
       "year": "2024",
@@ -10477,7 +9987,7 @@
         "中文期刊"
       ],
       "journalRef": "Chinese Journal of Lasers",
-      "url": "https://doi.org/10.3788/cjl240799",
+      "url": "https://doi.org/10.3788/cjl231086",
       "pdfUrl": "",
       "source": "中文期刊",
       "sourceName": "Chinese Journal of Lasers",
@@ -10486,47 +9996,8 @@
       "topics": [
         "plasma"
       ],
-      "bibtex": "@article{cn2024han5mt,\n  title        = {{基于狄拉克半金属的混合等离子体宽带可调谐太赫兹波导}},\n  author       = {Dai Zijie 戴子杰 and Lai Longhao 赖隆浩 and Pan Eryi 潘尔怡 and Ye Yunxia 叶云霞 and Chen Mingyang 陈明阳 and Huang Zhiming 黄志明},\n  journal      = {Chinese Journal of Lasers},\n  year         = {2024},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/cjl240799},\n  url          = {https://doi.org/10.3788/cjl240799},\n  language     = {zh},\n}"
-    },
-    {
-      "id": "cn-1yf6zbk",
-      "doi": "10.3788/aos231884",
-      "title": "基于磁场调控微波等离子体的发射光谱特性研究",
-      "abstract": "",
-      "authors": [
-        "Zhang Hao 张昊",
-        "Wang Yurui 王御睿",
-        "Gao Deng 高登",
-        "Zhang Yu 张宇",
-        "Huang Gehao 黄戈豪",
-        "Cao Wei 曹为",
-        "Ma Zhibin 马志斌"
-      ],
-      "authorLine": "Zhang Hao 张昊, Wang Yurui 王御睿, Gao Deng 高登 等 7 位作者",
-      "publishedAt": "2024-01-01T00:00:00Z",
-      "date": "2024-01-01",
-      "year": "2024",
-      "primaryCategory": "",
-      "categories": [
-        "中文期刊"
-      ],
-      "journalRef": "Acta Optica Sinica",
-      "url": "https://doi.org/10.3788/aos231884",
-      "pdfUrl": "",
-      "source": "中文期刊",
-      "sourceName": "Acta Optica Sinica",
-      "sourceId": "cnjournal",
-      "lang": "zh",
-      "topics": [
-        "plasma"
-      ],
-      "bibtex": "@article{cn20241yf6zbk,\n  title        = {{基于磁场调控微波等离子体的发射光谱特性研究}},\n  author       = {Zhang Hao 张昊 and Wang Yurui 王御睿 and Gao Deng 高登 and Zhang Yu 张宇 and Huang Gehao 黄戈豪 and Cao Wei 曹为 and Ma Zhibin 马志斌},\n  journal      = {Acta Optica Sinica},\n  year         = {2024},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/aos231884},\n  url          = {https://doi.org/10.3788/aos231884},\n  language     = {zh},\n}"
+      "bibtex": "@article{cn2024hp8w9k,\n  title        = {{激光等离子体爆轰波血栓推进机理的数值模拟研究}},\n  author       = {Ge Yang 葛杨 and Li Hanyang 李寒阳 and Wang Hongtao 王鸿涛 and Chen Ying 陈营 and Yang Xulong 杨旭龙 and Zhou Gaoqian 周高仟},\n  journal      = {Chinese Journal of Lasers},\n  year         = {2024},\n  publisher    = {Shanghai Institute of Optics and Fine Mechanics},\n  doi          = {10.3788/cjl231086},\n  url          = {https://doi.org/10.3788/cjl231086},\n  language     = {zh},\n}"
     }
   ],
-  "errors": [
-    {
-      "source": "等离子体所",
-      "error": "request timeout"
-    }
-  ]
+  "errors": []
 }

@@ -53,6 +53,7 @@ function loadSeed() {
 function loadCache() {
   const cache = readJson(CACHE_FILE);
   if (!cache || !cache.data || !Array.isArray(cache.data.papers)) return null;
+  if (cache.data.schemaVersion !== 2) return null;
   if (Date.now() - (cache.savedAt || 0) > CACHE_TRUST_MS) return null;
   return cache;
 }
