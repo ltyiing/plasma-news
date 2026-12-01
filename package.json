@@ -1,0 +1,15 @@
+{
+  "name": "fusion-plasma-daily",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily digest of plasma physics and controlled fusion news, arXiv paper abstracts and BibTeX citations.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/build-seed.js"
+  },
+  "license": "MIT"
+}
