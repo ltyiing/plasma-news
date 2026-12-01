@@ -11,6 +11,7 @@ const state = {
   pageSize: 10,
   shown: 10,
   pollTimer: null,
+  static: false,
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -84,14 +85,40 @@ function hexToRgb(hex) {
 /* ------------------------------ data ------------------------------ */
 
 async function loadData() {
-  const res = await fetch('/api/data', { cache: 'no-store' });
+  // 动态部署（Node 服务）优先；静态托管（GitHub Pages）回退到 data.json
+  try {
+    const res = await fetch('./api/data', { cache: 'no-store' });
+    const ct = res.headers.get('content-type') || '';
+    if (res.ok && ct.includes('json')) {
+      const payload = await res.json();
+      state.data = payload.data;
+      state.meta = payload.meta;
+      state.static = false;
+      return;
+    }
+  } catch (_) {
+    /* fall through to static snapshot */
+  }
+  const res = await fetch('./data.json', { cache: 'no-store' });
   if (!res.ok) throw new Error('HTTP ' + res.status);
-  const payload = await res.json();
-  state.data = payload.data;
-  state.meta = payload.meta;
+  const data = await res.json();
+  state.data = data;
+  state.meta = {
+    mode: 'static',
+    refreshing: false,
+    lastError: null,
+    liveAt: data.generatedAt,
+    nextRefreshAt: null,
+    ttlHours: 24,
+  };
+  state.static = true;
 }
 
 async function triggerRefresh() {
+  if (state.static) {
+    showToast('静态站点由每日自动构建更新，无法手动刷新');
+    return;
+  }
   try {
     $('#refreshBtn').classList.add('busy');
     $('#refreshBtn').disabled = true;
@@ -148,6 +175,9 @@ function renderStatus() {
   if (state.meta.refreshing) {
     pill.classList.add('busy');
     text.textContent = '正在抓取最新数据…';
+  } else if (state.meta.mode === 'static') {
+    pill.classList.add('live');
+    text.textContent = '静态快照 · 每日自动构建';
   } else if (state.meta.mode === 'live') {
     pill.classList.add('live');
     text.textContent = '实时数据 · 自动更新';
@@ -681,6 +711,10 @@ async function init() {
     return;
   }
   renderAll();
+  if (state.static) {
+    const btn = $('#refreshBtn');
+    if (btn) btn.hidden = true;
+  }
   if (state.meta && state.meta.refreshing) {
     $('#refreshBtn').classList.add('busy');
     pollUntilDone();
