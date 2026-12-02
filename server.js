@@ -74,7 +74,7 @@ async function refresh(reason) {
   state.refreshing = true;
   state.lastAttemptAt = Date.now();
   try {
-    const data = await buildDataset();
+    const data = await buildDataset(state.data);
     const empty = data.news.length === 0 && data.papers.length === 0;
     if (empty) {
       state.lastError = '上游数据源暂时不可达，正在展示最近一次成功抓取的快照。';
@@ -83,7 +83,7 @@ async function refresh(reason) {
       state.mode = 'live';
       state.liveAt = Date.now();
       state.lastError = data.errors && data.errors.length
-        ? `${data.errors.length} 个来源本次抓取失败，稍后自动重试。`
+        ? `${data.errors.length} 个来源本次抓取失败${data.fallback && data.fallback.arxiv ? '，已保留上一次成功的 arXiv 论文' : ''}，稍后自动重试。`
         : null;
       persist(data);
       console.log(

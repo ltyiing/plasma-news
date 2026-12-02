@@ -14,7 +14,26 @@ const { buildDataset } = require('../lib/sources');
   const out = path.join(root, '_site');
   const started = Date.now();
 
-  const data = await buildDataset();
+  const previous = [
+    path.join(out, 'data.json'),
+    path.join(root, 'public', 'data.json'),
+    path.join(root, 'data', 'seed.json'),
+  ]
+    .map((file) => {
+      try {
+        return JSON.parse(fs.readFileSync(file, 'utf8'));
+      } catch (_) {
+        return null;
+      }
+    })
+    .filter((data) => data && Array.isArray(data.papers))
+    .sort(
+      (a, b) =>
+        b.papers.filter((p) => p.sourceId === 'arxiv' || p.kind === 'arxiv').length -
+        a.papers.filter((p) => p.sourceId === 'arxiv' || p.kind === 'arxiv').length
+    )[0];
+
+  const data = await buildDataset(previous);
 
   fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(out, { recursive: true });
